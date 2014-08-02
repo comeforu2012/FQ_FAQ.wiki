@@ -14,7 +14,8 @@
 * （32位）：http://pan.baidu.com/s/1dDjBPOt
 * （64位）：http://pan.baidu.com/s/1bnB0paf
 
-**注：**如果你的XP不是sp3而是sp2，那么你需要先安装Windows Installer 3.1才可以安装成功.NET Framework 2.0，
+**注：**
+如果你的XP不是sp3而是sp2，那么你需要先安装Windows Installer 3.1才可以安装成功.NET Framework 2.0，
 
 Windows Installer 3.1下载地址：
 * 微软官网：http://www.microsoft.com/zh-cn/download/details.aspx?id=25
