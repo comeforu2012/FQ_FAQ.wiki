@@ -3,14 +3,19 @@
 ![](https://oq1nbq.bl3301.livefilestore.com/y2mNQOky2UhPFIsGk4gQvYLHgZ2M8nZfhpjUb_SWjcF05TZLoma3Ypxdtq4ZxFn4cMQJ-pSg97d7o0FzKuSAhu3yxrVQfrjchCVRFwJOFjfkpNlIjGzd9J9yQJAtrnZYxdl/f3d3572c11dfa9ec23221dfa60d0f703908fc1cb.jpg?psid=1)
 
 **解决方法：**
+
 下载并安装这个.NET Framework 2.0就可以。
+
 .NET Framework 2.0下载地址：
+
 微软官网：http://www.microsoft.com/zh-cn/download/details.aspx?id=1639
+
 我网盘：
 * （32位）：http://pan.baidu.com/s/1dDjBPOt
 * （64位）：http://pan.baidu.com/s/1bnB0paf
 
 **注：**如果你的XP不是sp3而是sp2，那么你需要先安装Windows Installer 3.1才可以安装成功.NET Framework 2.0，
+
 Windows Installer 3.1下载地址：
 * 微软官网：http://www.microsoft.com/zh-cn/download/details.aspx?id=25
 * 我网盘：http://pan.baidu.com/s/1eQy2T6E
