@@ -2,9 +2,7 @@
 
 ![](https://oq1nbq.bl3301.livefilestore.com/y2mNQOky2UhPFIsGk4gQvYLHgZ2M8nZfhpjUb_SWjcF05TZLoma3Ypxdtq4ZxFn4cMQJ-pSg97d7o0FzKuSAhu3yxrVQfrjchCVRFwJOFjfkpNlIjGzd9J9yQJAtrnZYxdl/f3d3572c11dfa9ec23221dfa60d0f703908fc1cb.jpg?psid=1)
 
-**解决方法：**
-
-下载并安装这个.NET Framework 2.0就可以。
+**解决方法：**下载并安装这个.NET Framework 2.0就可以。
 
 .NET Framework 2.0下载地址：
 
@@ -13,6 +11,8 @@
 我网盘：
 * （32位）：http://pan.baidu.com/s/1dDjBPOt
 * （64位）：http://pan.baidu.com/s/1bnB0paf
+
+***
 
 **注：**
 
