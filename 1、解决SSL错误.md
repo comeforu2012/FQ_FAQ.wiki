@@ -1,4 +1,4 @@
-如果你使用我分享的的[谷歌浏览器](https://github.com/comeforu2012/truth/wiki/ChromePlus)遇到访问YouTube、Facebook、Twitter、Google等以https开头的网址时出现【SSL错误】，https那里有个斜杠，如下图：
+如果你使用我分享的的**[谷歌浏览器](https://github.com/comeforu2012/truth/wiki/ChromePlus)**遇到访问YouTube、Facebook、Twitter、Google等以https开头的网址时出现【SSL错误】，https那里有个斜杠，如下图：
 
 ![](https://l1gipa.bl3301.livefilestore.com/y2m-EnWrneG7IeXK-xn1NTr6j---1VnLuK6vvmOY22gyklvuvslN4KEBL5P5stqBFVRu4Ep2NfCKWiluZ_LlEdOQjsHfzGEmThpoJw71O1CLhb7i3CngAREUBDi48I58BtE/psb%20%280%29.png?psid=1)
 
@@ -35,9 +35,9 @@
 
 提示导入成功，点【确定】，最后关闭那个证书窗口就可以了。 
 
-**说明：**如果相比[火狐](https://github.com/comeforu2012/truth/wiki/FirefoxPlus)来说你更喜欢用[谷歌浏览器](https://github.com/comeforu2012/truth/wiki/ChromePlus)，那么导入证书这个操作就是必须掌握的技术，整个过程比较简单，用不了一分钟。只需要导入一次，除非是重装了系统或者从证书管理器里删除了证书，否则不需要再次导入。
+**说明：**如果相比**[火狐](https://github.com/comeforu2012/truth/wiki/FirefoxPlus)**来说你更喜欢用[谷歌浏览器](https://github.com/comeforu2012/truth/wiki/ChromePlus)，那么导入证书这个操作就是必须掌握的技术，整个过程比较简单，用不了一分钟。只需要导入一次，除非是重装了系统或者从证书管理器里删除了证书，否则不需要再次导入。
 
 > 其实GoAgent软件本身具备自动导入证书的功能，在第一次启动软件的时候就执行自动导入证书到系统中，但是由于每个电脑内的环境不一样，个别安全类软件一干扰，就会造成证书不能成功导入，直接影响https开头的网站。
      
 
-**注：**[火狐](https://github.com/comeforu2012/truth/wiki/FirefoxPlus)内置证书管理器，那个我已经导入了证书，所以火狐一般不会出现这个问题。除了火狐，其它浏览器都是使用系统的证书管理器，所以才会出现这样的问题，但也不是每台电脑都会出现。
+**注：****[火狐](https://github.com/comeforu2012/truth/wiki/FirefoxPlus)**内置证书管理器，那个我已经导入了证书，所以火狐一般不会出现这个问题。除了火狐，其它浏览器都是使用系统的证书管理器，所以才会出现这样的问题，但也不是每台电脑都会出现。
