@@ -1,3 +1,7 @@
+* 由于1-Click YouTube Video Download扩展程序最新版已经解决了这个问题，所以此文不需要再看了。
+
+***
+
 YouTube 最近页面改版，造成一些下载YouTube视频的扩展无法显示在页面上，**[火狐浏览器](https://github.com/comeforu2012/truth/wiki/FirefoxPlus)**用的1-Click YouTube Video Download这个扩展虽然按钮还在，但点击按钮后，下载菜单却被遮挡。如下图：
 
 ![](https://karphg.bl3301.livefilestore.com/y2m-LJZvcysbWKsLMOnlOrWF9uTV4YpEWh0kxryHR-IrBxywkBtgWZCvYWTLkSQcE2rzUqUzUfe1yp9_Td2TpEcb20rJx4mWW_BWJvFlkYAJmw51eGRa-bB8K-1TsQJxTWv/Image%202.png?psid=1)
