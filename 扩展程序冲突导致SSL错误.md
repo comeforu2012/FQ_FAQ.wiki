@@ -1,0 +1,3 @@
+有网友反映，在安装了“恢复最近关闭的标签”这个Chrome扩展程序后，会出现访问https开头的网址时出现SSL错误，浏览器地址栏的https会出现个斜杠，如下图：
+
+![](https://k38ktq.bl3301.livefilestore.com/y2mOOCm8NcjG3yW1L85IH1HqpdRC5-zH6_87zqQkTVO5zbJv3VWcyG0GuMPX3FuRX_nUTqiwkY2Blky1TVs2w5D2CkP4t8d_8VQ0itDAKvU8DLQ3i2px8NQUqoEzmVZutmr/u.png?psid=1)
