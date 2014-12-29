@@ -12,10 +12,13 @@
 
 ***
 
-**注：**
+## 注：
 
 如果你的XP不是sp3而是sp2，那么你需要先安装Windows Installer 3.1才可以安装成功.NET Framework 2.0，
 
 Windows Installer 3.1下载地址：
 * 微软官网：http://www.microsoft.com/zh-cn/download/details.aspx?id=25
 * 我网盘：http://pan.baidu.com/s/1eQy2T6E
+## 另：
+* GoGo234版需要安装.NET Framework 3.5（[点这里去官网下载](http://www.microsoft.com/zh-cn/download/details.aspx?id=22)）
+* GoGo239版需要安装.NET Framework 4.0（[点这里去官网下载](http://www.microsoft.com/zh-cn/download/details.aspx?id=17718)）
