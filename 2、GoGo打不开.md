@@ -19,6 +19,7 @@
 Windows Installer 3.1下载地址：
 * 微软官网：http://www.microsoft.com/zh-cn/download/details.aspx?id=25
 * 我网盘：http://pan.baidu.com/s/1eQy2T6E
+
 ## 另：
 * GoGo234版需要安装.NET Framework 3.5（[点这里去官网下载](http://www.microsoft.com/zh-cn/download/details.aspx?id=22)）
 * GoGo239版需要安装.NET Framework 4.0（[点这里去官网下载](http://www.microsoft.com/zh-cn/download/details.aspx?id=17718)）
