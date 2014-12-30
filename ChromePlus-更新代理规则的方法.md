@@ -1,0 +1,5 @@
+ChromePlus的代理规则默认设置是每6小时从网上的代理列表更新一次。
+手动更新此列表的方法如下图：
+
+![](https://ztpcea.bl3301.livefilestore.com/y2mN8LpV8uDck2MMNfa-RusOvoaySbfqXJWOH04kc9wUHz7VSbnpXiurFhXEpnn9LPJ55XXLs4mjU9MKkNVFdSXqcnUXd5rLVy9GhhaO9JGBsyTIS0UA0LsvcO2ENAWdMMg1VMmRJIlx544X5V0Or9PKBYt7UbUZ9GHm0grjBHORBE/Image%203.png?psid=1)
+
