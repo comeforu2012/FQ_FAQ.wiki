@@ -10,7 +10,7 @@
 
 **首先，**关闭已经打开的浏览器和黑色的GoAgent软件窗口，关闭占用带宽的其它软件。然后按照下面步骤操作。
 
-**（一）**打开Agent文件夹，双击运行里面的GoGo234.exe，圆形蓝色图标那个就是，双击后会打开软件窗口（如下图）
+**（一）**打开Agent文件夹，双击运行里面的**GoGo234.exe**，圆形蓝色图标那个就是，双击后会打开软件窗口（如下图）
 【如果没有打开下图的软件窗口，而是提示“应用程序正常初始化失败”，说明你系统需要安装Microsoft .NET Framework 3.5的环境支持，.NET Frameworks 3.5下载地址： http://www.microsoft.com/zh-cn/download/details.aspx?id=22
 
 ![](https://msafyw.bl3301.livefilestore.com/y2mm9NgYuvy51fgEYvdsUW_Z7yEanT1e9bPCKJ5IVF5dOff7m5T2wpGGLB-rajMmwAmRBLxds7IHGcIhYrIlLJ9XjpnX3BUiJYFgFFds754ijqvSarCg5uV8hE-8fbR9GMW/image003.png?psid=1)
