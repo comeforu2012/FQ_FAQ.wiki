@@ -19,12 +19,12 @@
 
 ![](https://ztomjw.bl3301.livefilestore.com/y2m4JyO0P27dUNTjbWV7eyinlW2d_nb38SKDmAjZGSRqIJVplfGGpcFJbxqz-GTSN3OsQQY1Ey9_TonP6qfX2FqclG5OaX52E8wC1J_D8bsIjYNuRj-2PMABQwZtuluniK0FfGxXtVNeZ2V6A6alKSaYDAKkLxJwGQFLy-N2YWyqJg/Image%202.png?psid=1)
 
-上图这一步是询问你想要获取多少个可用的ip，默认是20个，点“**确定**”，然后软件就开始测试可用的通道，当软件窗口右上方的数值达到20时就是找到了20个ip，如下图，.
+上图这一步是询问你想要获取多少个ip，默认是20个，点“**确定**”，然后软件就开始测试可用的通道，当软件窗口上方的进度条到头，数值达到20时就是找到了20个ip（也可能多几个），如下图，.
 
 ![](https://ztomjw.bl3301.livefilestore.com/y2mg6PK3VV690pgq9uqMhSPbGZVSeH6wIwOFfOoITGnkKQeUbRCQCKmq46yTR-m3EmGHAH4C-hurA5NEx5mhFl68A4S2RJ_Lc-suo9kujIHgW53NJ6vydZa1tVYG15UxWOlx9YnfZWDrLnuHdjW3pSlNw3mZlSVj2CFycSklUoNB3g/Image%209.png?psid=1)
 
-找到20个可用的ip可能需要几分钟或者更长时间，取决于你那里的网络封锁情况，还和你的系统是否修改过TCP/IP的半开连接数有关。
-找到可用的ip后，左键点一下下图箭头所指的**证书**那个位置，也就是将搜到的ip排序，让有效的排在最上面（注意那个小三角的尖向上），**GA**开头的是有效的、可以用的，如果有搜到NN开头的那就是不能用的。
+找到20个ip可能需要几分钟或者更长时间，取决于你那里的网络封锁情况，还和你的系统是否修改过TCP/IP的半开连接数有关。
+找到可用的ip后，左键点一下下图箭头所指的**证书**那个位置，这样是将搜到的ip排序，让有效的排在最上面（注意那个小三角的尖向上），**GA**开头的是有效的、可以用的，如果有搜到NN开头的那就是不能用的。
 
 ![](https://ztomjw.bl3301.livefilestore.com/y2mv_dKPVgOgJB20gVApEHIjx0rt46WaD-K701wGzvSKYlNaZQie4wcD4JC_dhHmjl_OXQ9MJLBKIc_G_RfVraxSkVZ7IJBoUqo0KvpLYvX0FmuU5pcq2_Gz-mE84iEbXStvTmYw5M_MnuioRd5Go2C-s-z_dd5KTpvZufySuk0G6o/Image%208.png?psid=1)
 
@@ -49,4 +49,9 @@ https://github.com/comeforu2012/FQ_FAQ/wiki/3%E3%80%81TCPIP%E8%BF%9E%E6%8E%A5%E6
 2）软件默认一次搜到20个可用ip，你可以修改这个数值，但是把过多的ip应用到配置文件中，效果并不好。
 
 3）当你找到了一些可以用的ip后，不要再对已经找到的ip进行重复测试，切记！也就是说，找到可用的ip后，不要再点软件上方的那个“**标准测试**”的按钮，这样可能会造成已经得到的ip被防火墙屏蔽。
+
+4）“**测试次数**”那个数值：越大，搜到的ip能用的时间可能越长；越小，得到的高速ip可能越多，但不一定能用长。
+
+5）把搜ip的方法告诉给你的朋友，让她/他自己搜，这样每个人使用的ip不同，那么也不容易被防火墙干扰。
+
 
