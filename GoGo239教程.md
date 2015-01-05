@@ -2,7 +2,7 @@
 
 【由于本软件使用谷歌服务器做跳板，而大陆防火墙对谷歌又持续封锁，所以我在软件内添加的那些谷歌服务器ip隔段时间可能就不好用了，不过不用担心，谷歌有海量ip，只需要按照下面的方法搜一些可用的就行了。下面的方法实际操作过程只需要几分钟，一点也不难。】
 
-**什么样的情况可以使用以下的方法？**比如：1、被封网站能打开，但是速度非常慢。2、被封网站打不开，火狐浏览器窗口显示“无法连接到代理服务器”，软件窗口内，就是那个黑色窗口内出现大量的黄字，不是网址形式的黄字，而是ip地址，比如下图这样的：
+**什么样的情况可以使用以下的方法？**比如：**1、**被封网站能打开，但是速度非常慢。**2、**被封网站打不开，火狐浏览器窗口显示“无法连接到代理服务器”，软件窗口内，就是那个黑色窗口内出现大量的黄字，不是英文网址形式的黄字，而是数字ip地址，比如下图这样的：
 
 ![](https://msafyw.bl3301.livefilestore.com/y2mGz2tLQrMVkH0T3cHXqrExRExRaqisMf_AIxLMllM0YbI-LB9pTdMGEMqcFJyYxU8PYRLEVztU8MrDBAEgqPzTiXvGifigz2TdeBXKc9ky1fhni163kWR4hKSQy2jje4D/image001.png?psid=1)
 
@@ -11,7 +11,7 @@
 **首先，**关闭已经打开的浏览器和黑色的软件窗口，关闭占用带宽的其它软件。然后按照下面步骤操作。
 
 **（一）**打开Agent文件夹，双击运行里面的**GoGo239.exe**，圆形蓝色图标那个就是，双击后会打开软件窗口（如下图）
-【如果没有打开下图的软件窗口，而是提示“应用程序正常初始化失败”，说明你系统需要安装Microsoft .NET Framework 4.0的环境支持（这个是必须有的），.NET Frameworks 4.0下载地址： http://www.microsoft.com/zh-cn/download/details.aspx?id=17718
+【如果没有打开下图的软件窗口，而是提示“应用程序正常初始化失败”等错误，说明你系统需要安装Microsoft .NET Framework 4.0的环境支持（这个是必须有的），.NET Frameworks 4.0下载地址： http://www.microsoft.com/zh-cn/download/details.aspx?id=17718
 
 ![](https://ztomjw.bl3301.livefilestore.com/y2m3-LySyxMDrSqxedBdJNWmNU2HXXTGuTFEG9JM5u_D3MH2Q1TL-Qelv3w6fu_gmydZcMtDmwQ3qFE27Sq_umN2AU4tdYGJggLcUx2J2VIcQUwJ2EuMDRrwmRuXsvb4METYT-bJWgMo7zovjWOLs5yaqMDgJpatTzn6dgv4uRr2EY/Image%201.png?psid=1)
 
@@ -42,6 +42,7 @@
 ***
 
 **（二）特别需要注意的几个方面**
+
 1）XP系统用户，如果检测ip的速度很慢，几分钟也找不到一个可用ip，那么你可以尝试修改系统的TCP/IP并发连接数，方法和详情请看我这篇日志：
 https://github.com/comeforu2012/FQ_FAQ/wiki/3%E3%80%81TCPIP%E8%BF%9E%E6%8E%A5%E6%95%B0%E4%BF%AE%E6%94%B9
 
