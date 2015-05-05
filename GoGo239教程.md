@@ -11,7 +11,7 @@
 **首先，**关闭已经打开的浏览器和黑色的软件窗口，退出占用带宽的其它软件。然后按照下面步骤操作。
 
 **（一）**打开Agent文件夹，双击运行里面的**GoGo239.exe**，圆形蓝色图标那个就是，双击后会打开软件窗口（如下图）
-【如果没有打开下图的软件窗口，而是提示“应用程序正常初始化失败”等错误，说明你系统需要安装Microsoft .NET Framework 4.0的环境支持（这个是必须有的），.NET Frameworks 4.0下载地址： http://www.microsoft.com/zh-cn/download/details.aspx?id=17718
+【如果没有打开下图的软件窗口，而是提示“应用程序正常初始化失败”等错误，说明你系统需要安装Microsoft .NET Framework 4.0的环境支持（这个是必须有的），.NET Frameworks 4.0下载地址： http://www.microsoft.com/zh-cn/download/details.aspx?id=17718 并且确保系统补丁打满。如果装了.Net但还是运行出错的，管理员CMD运行 sfc /scannow 修复试试。】
 
 ![](https://ztomjw.bl3301.livefilestore.com/y2m3-LySyxMDrSqxedBdJNWmNU2HXXTGuTFEG9JM5u_D3MH2Q1TL-Qelv3w6fu_gmydZcMtDmwQ3qFE27Sq_umN2AU4tdYGJggLcUx2J2VIcQUwJ2EuMDRrwmRuXsvb4METYT-bJWgMo7zovjWOLs5yaqMDgJpatTzn6dgv4uRr2EY/Image%201.png?psid=1)
 
