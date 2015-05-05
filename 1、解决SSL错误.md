@@ -1,4 +1,8 @@
-如果你使用我分享的的**[谷歌浏览器](https://github.com/comeforu2012/truth/wiki/ChromePlus)**遇到访问YouTube、Facebook、Twitter、Google等以https开头的网址时出现【SSL错误】，https那里有个斜杠，如下图：
+如果你的系统是Win7及以上系统，一般来说，右键点击Chrome+.exe，然后再点“以管理员身份运行”，这样操作一次就不会出现下面的情况。你可以先试试，还是不行再往下看。
+
+***
+
+当你使用我分享的的**[谷歌浏览器](https://github.com/comeforu2012/truth/wiki/ChromePlus)**遇到访问YouTube、Facebook、Twitter、Google等以https开头的网址时出现【SSL错误】，https那里有个斜杠，如下图：
 
 ![](https://l1gipa.bl3301.livefilestore.com/y2m-EnWrneG7IeXK-xn1NTr6j---1VnLuK6vvmOY22gyklvuvslN4KEBL5P5stqBFVRu4Ep2NfCKWiluZ_LlEdOQjsHfzGEmThpoJw71O1CLhb7i3CngAREUBDi48I58BtE/psb%20%280%29.png?psid=1)
 
